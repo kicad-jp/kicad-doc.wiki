@@ -1,9 +1,15 @@
 **現在の翻訳ステータス**
-- Pcbnew - 0%翻訳済み（1名アサイン中）
-- KiCad - 90%翻訳済み（1名アサイン中）
-- Getting_Started_in_KiCad 0%翻訳済み　(1名アサイン中)
-- IDF_Exporter - 100%翻訳済み - [チェック中](http://kicad.jp/translate/IDF_Exporter/IDF_Exporter-ja.html)
-- Pl_Editor - 100%翻訳済み - [チェック中](http://kicad.jp/translate/Pl_Editor/Pl_Editor-ja.html)
+
+File                     |文字列数|翻訳 | アサイン
+-------------------------|------|------|----------
+CvPcb                    |  255 |   0% | 0名 
+Eeschema                 | 1292 |   0% | 0名 
+GerbView                 |  403 |   0% | 0名 
+Getting_Started_in_KiCad |  326 |   0% | 1名 
+IDF_Exporter             |   94 | 100% | [チェック中](http://kicad.jp/translate/IDF_Exporter/IDF_Exporter-ja.html)
+KiCad                    |  173 |  90% | 1名 
+Pcbnew                   | 1178 |   0% | 1名 
+Pl_Editor                |  230 | 100% | [チェック中](http://kicad.jp/translate/Pl_Editor/Pl_Editor-ja.html)
 
 **翻訳作業の概要**
 
