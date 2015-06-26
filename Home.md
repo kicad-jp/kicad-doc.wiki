@@ -1,3 +1,10 @@
+**現在の翻訳ステータス**
+・Pcbnew - 0%翻訳済み（1名アサイン中）
+・KiCad - 90%翻訳済み（1名アサイン中）
+・Getting_Started_in_KiCad 0%翻訳済み　(1名アサイン中)
+・IDF_Exporter - 100%翻訳済み - チェック中
+・Pl_Editor - 100%翻訳済み - チェック中
+
 **翻訳作業の概要**
 
  - 翻訳作業と聞いて身構える必要はありません．過去のドキュメントからのコピー＆ペーストが主要な作業になります，
@@ -21,10 +28,6 @@
 **参照すべき過去のドキュメント**
 
  - http://bazaar.launchpad.net/~kicad-developers/kicad/doc/files/head:/doc/help/ja/
-
-**現在の翻訳の進捗状況**
-
- - https://github.com/yoneken/kicad-doc/blob/japanese/src/i18n_status.csv
 
 **KiCadドキュメント公式情報**
 
