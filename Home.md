@@ -3,7 +3,7 @@
 File                     |文字列数|翻訳 | アサイン | 備考 |
 -------------------------|------|------|----------|-------|
 [CvPcb](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/CvPcb/po/ja.po)                    |  255 |   0% | 0名 | 優先度低 |
-[Eeschema](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Eeschema/po/ja.po)                 | 1292 |   20% | 0名 | 複数名希望 |
+[Eeschema](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Eeschema/po/ja.po)                 | 1292 |   39% | 0名 | 複数名希望 |
 [GerbView](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/GerbView/po/ja.po)                 |  403 |   0% | 0名 |  |
 [Getting_Started_in_KiCad](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Getting_Started_in_KiCad/po/ja.po) |  326 |   73% | 1名 |  |
 [IDF_Exporter](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/IDF_Exporter/po/ja.po)             |   94 | 100% | [チェック中](http://kicad.jp/translate/IDF_Exporter/IDF_Exporter-ja.html) |  |
