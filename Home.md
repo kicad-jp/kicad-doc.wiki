@@ -1,4 +1,4 @@
-**現在の翻訳ステータス**
+# 現在の翻訳ステータス
 
 File                     |文字列数|翻訳 | アサイン | 備考 |
 -------------------------|------|------|----------|-------|
@@ -11,36 +11,36 @@ File                     |文字列数|翻訳 | アサイン | 備考 |
 [Pcbnew](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Pcbnew/po/ja.po)                   | 1178 |   99% | 1名 | 複数名希望 |
 [Pl_Editor](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Pl_Editor/po/ja.po)                |  230 | 100% | [チェック中](http://kicad.jp/translate/Pl_Editor/Pl_Editor-ja.html) |  |
 
-**翻訳作業の概要**
+# 翻訳作業の概要
 
  - 翻訳作業と聞いて身構える必要はありません．過去のドキュメントからのコピー＆ペーストが主要な作業になります，
  - 先に自分が担当する場所をメーリングリスト等で宣言してから翻訳を始めると，他の人と作業場所が被ってしまう被害を防げます．
  - 全てが終わってから報告しようとせず，その日その日に，できたところだけ細切れにして翻訳したファイルを送ってください．
 
-**翻訳作業の心得**
+# 翻訳作業の心得
 
  - なるべく，過去の翻訳のコピペで済ます
  - ドキュメント全体で，１つの単語には１つの訳語を当てるようにする
 
-**翻訳対象となるファイル**
+# 翻訳対象となるファイル
 
  - https://github.com/yoneken/kicad-doc/tree/japanese
  - この中の、`src/アプリケーション名/po/ja.po` が翻訳しなければならないファイルになります。
 
-**翻訳作業で使うツール**
+# 翻訳作業で使うツール
 
  - PoEdit http://osdn.jp/projects/sfnet_poedit/
 
-**参照すべき過去のドキュメント**
+# 参照すべき過去のドキュメント
 
  - http://bazaar.launchpad.net/~kicad-developers/kicad/doc/files/head:/doc/help/ja/
 
-**KiCadドキュメント公式情報**
+# KiCadドキュメント公式情報
 
  - 旧版: https://code.launchpad.net/~kicad-developers/kicad/doc
  - 新版: https://github.com/KiCad/kicad-doc
 
-**GitHubに関するFAQ**
+# GitHubに関するFAQ
 <pre>
 １）単独poファイルのダウンロード方法
 
@@ -60,7 +60,7 @@ https://github.com/yoneken/kicad-doc/blob/japanese/src/Eeschema/po/ja.po
 あとでPDFに出力した段階で微調整をかけます．
 </pre>
 
-**翻訳メモ**
+# 翻訳メモ
 
 ### 入力時の注意事項
  コピペ部分要注意、最後に置換等をすること、KiCad翻訳のローカルルール
