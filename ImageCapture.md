@@ -3,13 +3,13 @@
 File                     |画像数|キャプチャ | アサイン | 備考 |
 -------------------------|------|-----------|----------|------|
 CvPcb                    |  20* |    0%     | 0名      |  |
-Eeschema                 |   38 |    0%     | 0名      |  |
-GerbView                 |   11 |    0%     | 0名      |  |
-Getting_Started_in_KiCad |   14 |    0%     | 0名      |  |
-IDF_Exporter             |    3 |   67%     | @nosuz      | [図2](https://github.com/yoneken/kicad-doc/blob/japanese/src/IDF_Exporter/images/idf_select.png)のIDFファイルが必要 |
+Eeschema                 |   38 |    0%     | (@nosuz) | 次に着手 |
+GerbView                 |   11 |    0%     | @nosuz   | ほぼ完了 |
+Getting_Started_in_KiCad |   14 |    0%     | (@kinichiro) | 次に着手 |
+IDF_Exporter             |    3 |   67%     | @nosuz   | [図2](https://github.com/yoneken/kicad-doc/blob/japanese/src/IDF_Exporter/images/idf_select.png)のIDFファイルが必要 |
 KiCad                    |    6 |  100%     | [チェック中](http://kicad.jp/translate/KiCad/KiCad-ja.html) |  |
 Pcbnew                   |    3 |  100%     | [チェック中](http://kicad.jp/translate/Pcbnew/Pcbnew-ja.html) |  |
-Pl_Editor                |  37* |    0%     | 0名      |  |
+Pl_Editor                |  37* |    0%     | @kinichiro |  |
 
  - 画像数に'*'のある所は独立したenというディレクトリがあり、全てをキャプチャし直さなくてもよいかもしれません。
  - 次の場所のsrc以下の各ツールの下の images/ja_tmp/ というディレクトリに抜き出しました。
