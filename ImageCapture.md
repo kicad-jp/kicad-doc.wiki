@@ -6,7 +6,7 @@ CvPcb                    |  20* |    0%     | 0名      |  |
 Eeschema                 |   38 |    0%     | @nosuz |  |
 GerbView                 |   11 |  100%     | @nosuz   | poファイルの翻訳待ち |
 Getting_Started_in_KiCad |   14 |    0%     | (@kinichiro) | 次に着手 |
-IDF_Exporter             |    3 |   67%     | @nosuz   | [図2](https://github.com/yoneken/kicad-doc/blob/japanese/src/IDF_Exporter/images/idf_select.png)のIDFファイルが必要 |
+IDF_Exporter             |    3 |   [67%](http://kicad.jp/translate/IDF_Exporter/IDF_Exporter-ja.html)     | @nosuz   | [図2](https://github.com/yoneken/kicad-doc/blob/japanese/src/IDF_Exporter/images/idf_select.png)のIDFファイルが必要 |
 KiCad                    |    6 |  100%     | [チェック中](http://kicad.jp/translate/KiCad/KiCad-ja.html) |  |
 Pcbnew                   |    3 |  100%     | [チェック中](http://kicad.jp/translate/Pcbnew/Pcbnew-ja.html) |  |
 Pl_Editor                |  37* |    0%     | @kinichiro |  |
