@@ -2,7 +2,7 @@
 
 File                     |画像数|キャプチャ | アサイン | 備考 |
 -------------------------|------|-----------|----------|------|
-CvPcb                    |  20* |    0%     | 0名      |  |
+CvPcb                    |  20* |    0%     | @kinichiro |  |
 Eeschema                 |   38 |    95%    | @nosuz   |  |
 GerbView                 |   11 |  100%     | @nosuz   | poファイルの翻訳待ち |
 Getting_Started_in_KiCad |   11 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad/Getting_Started_in_KiCad-ja.html)  | @kinichiro | |
