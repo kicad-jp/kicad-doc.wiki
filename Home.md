@@ -2,7 +2,7 @@
 
 File                     |文字列数|翻訳 | アサイン | 備考 |
 -------------------------|------|------|----------|-------|
-[CvPcb](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/CvPcb/po/ja.po)                    |  255 |   [100%](http://kicad.jp/translate/CvPcb-ja.pdf | starfort |  |
+[CvPcb](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/CvPcb/po/ja.po)                    |  255 |   [100%](http://kicad.jp/translate/CvPcb-ja.pdf) | starfort |  |
 [Eeschema](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Eeschema/po/ja.po)                 | 1292 |  100% | starfort |  |
 [GerbView](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/GerbView/po/ja.po)                 |  403 |   0% | @kinichiro |  |
 [Getting_Started_in_KiCad](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Getting_Started_in_KiCad/po/ja.po) |  326 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad-ja.pdf) | @kinichiro |  |
