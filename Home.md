@@ -7,7 +7,7 @@ File                     |文字列数|翻訳プレビュー | アサイン | �
 [GerbView](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/GerbView/po/ja.po)                 |  403 | 100% | @kinichiro |  |
 [Getting_Started_in_KiCad](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Getting_Started_in_KiCad/po/ja.po) |  327 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad-ja.pdf) | @kinichiro |  |
 [IDF_Exporter](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/IDF_Exporter/po/ja.po)             |   96 | [100%](http://kicad.jp/translate/IDF_Exporter-ja.pdf) | starfort |  |
-[KiCad](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/KiCad/po/ja.po)                    |  175 | [88%](http://kicad.jp/translate/KiCad-ja.pdf) | @nosuz |  |
+[KiCad](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/KiCad/po/ja.po)                    |  175 | [100%](http://kicad.jp/translate/KiCad-ja.pdf) | @nosuz |  |
 [Pcbnew](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Pcbnew/po/ja.po)                   | 1183 |[100%](http://kicad.jp/translate/Pcbnew-ja.pdf) | @miettal |  |
 [Pl_Editor](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Pl_Editor/po/ja.po)                |  230 | [100%](http://kicad.jp/translate/Pl_Editor-ja.pdf) | starfort |  |
 
