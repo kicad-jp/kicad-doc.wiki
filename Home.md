@@ -1,6 +1,6 @@
 # 現在の翻訳ステータス
 
-File                     |文字列数|翻訳 | アサイン | 備考 |
+File                     |文字列数|翻訳プレビュー | アサイン | 備考 |
 -------------------------|------|------|----------|-------|
 [CvPcb](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/CvPcb/po/ja.po)                    |  254 |   [94%](http://kicad.jp/translate/CvPcb-ja.pdf) | starfort |  |
 [Eeschema](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Eeschema/po/ja.po)                 | 1292 |  [100%](http://kicad.jp/translate/Eeschema-ja.pdf) | starfort |  |
