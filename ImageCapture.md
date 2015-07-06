@@ -2,14 +2,14 @@
 
 File                     |画像数|キャプチャ | アサイン | 備考 |
 -------------------------|------|-----------|----------|------|
-CvPcb                    |  18* |  100%     | @kinichiro |  |
-Eeschema                 |   89 |  100%     | @nosuz   |  |
-GerbView                 |   11 |  100%     | @nosuz   | poファイルの翻訳待ち |
-Getting_Started_in_KiCad |   11 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad/Getting_Started_in_KiCad-ja.html)  | @kinichiro | |
-IDF_Exporter             |    3 |   [100%](http://kicad.jp/translate/IDF_Exporter/IDF_Exporter-ja.html)     | @nosuz   |  |
-KiCad                    |    6 | [100%](http://kicad.jp/translate/KiCad/KiCad-ja.html)  | @nosuz |  |
-Pcbnew                   |   118 | [92%](http://kicad.jp/translate/Pcbnew/Pcbnew-ja.html)   | starfort, @nosuz |  |
-Pl_Editor                |  27* | [100%](http://kicad.jp/translate/Pl_Editor/Pl_Editor-ja.html) | @kinichiro | |
+CvPcb                    |  18* |  [100%](http://kicad.jp/translate/CvPcb-ja.pdf)     | @kinichiro |  |
+Eeschema                 |   89 |  [100%](http://kicad.jp/translate/Eeschema-ja.pdf)     | @nosuz   |  |
+GerbView                 |   11 |  100%     | @nosuz   |  |
+Getting_Started_in_KiCad |   11 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad-ja.pdf)  | @kinichiro | |
+IDF_Exporter             |    3 |   [100%](http://kicad.jp/translate/IDF_Exporter-ja.pdf)     | @nosuz   |  |
+KiCad                    |    6 | [100%](http://kicad.jp/translate/KiCad-ja.pdf)  | @nosuz |  |
+Pcbnew                   |   118 | [100%](http://kicad.jp/translate/Pcbnew-ja.pdf)   | starfort, @nosuz |  |
+Pl_Editor                |  27* | [100%](http://kicad.jp/translate/Pl_Editor-ja.pdf) | @kinichiro | |
 
  - 画像数に'*'のある所は独立したenというディレクトリがあり、全てをキャプチャし直さなくてもよいかもしれません。
  - 次の場所のsrc以下の各ツールの下の images/ja_tmp/ というディレクトリに抜き出しました。
