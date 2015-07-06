@@ -3,12 +3,12 @@
 File                     |画像数|キャプチャ | アサイン | 備考 |
 -------------------------|------|-----------|----------|------|
 CvPcb                    |  18* |  100%     | @kinichiro |  |
-Eeschema                 |   89 |   60%     | @nosuz   | 作業中 |
+Eeschema                 |   89 |  100%     | @nosuz   |  |
 GerbView                 |   11 |  100%     | @nosuz   | poファイルの翻訳待ち |
 Getting_Started_in_KiCad |   11 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad/Getting_Started_in_KiCad-ja.html)  | @kinichiro | |
 IDF_Exporter             |    3 |   [100%](http://kicad.jp/translate/IDF_Exporter/IDF_Exporter-ja.html)     | @nosuz   |  |
 KiCad                    |    6 | [100%](http://kicad.jp/translate/KiCad/KiCad-ja.html)  | @nosuz |  |
-Pcbnew                   |   118 | [3%](http://kicad.jp/translate/Pcbnew/Pcbnew-ja.html)   | @nosuz |  |
+Pcbnew                   |   118 | [92%](http://kicad.jp/translate/Pcbnew/Pcbnew-ja.html)   | starfort, @nosuz |  |
 Pl_Editor                |  27* | [100%](http://kicad.jp/translate/Pl_Editor/Pl_Editor-ja.html) | @kinichiro | |
 
  - 画像数に'*'のある所は独立したenというディレクトリがあり、全てをキャプチャし直さなくてもよいかもしれません。
