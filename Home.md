@@ -4,7 +4,7 @@ File                     |文字列数|翻訳プレビュー | アサイン | �
 -------------------------|------|------|----------|-------|
 [CvPcb](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/CvPcb/po/ja.po)                    |  254 |   [100%](http://kicad.jp/translate/CvPcb-ja.pdf) | starfort |  |
 [Eeschema](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Eeschema/po/ja.po)                 | 1292 |  [100%](http://kicad.jp/translate/Eeschema-ja.pdf) | starfort |  |
-[GerbView](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/GerbView/po/ja.po)                 |  403 | 100% | @kinichiro |  |
+[GerbView](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/GerbView/po/ja.po)                 |  403 | [100%](http://kicad.jp/translate/GerbView-ja.pdf) | @kinichiro |  |
 [Getting_Started_in_KiCad](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/Getting_Started_in_KiCad/po/ja.po) |  327 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad-ja.pdf) | @kinichiro |  |
 [IDF_Exporter](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/IDF_Exporter/po/ja.po)             |   96 | [100%](http://kicad.jp/translate/IDF_Exporter-ja.pdf) | starfort |  |
 [KiCad](https://raw.githubusercontent.com/yoneken/kicad-doc/japanese/src/KiCad/po/ja.po)                    |  175 | [100%](http://kicad.jp/translate/KiCad-ja.pdf) | @nosuz |  |
