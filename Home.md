@@ -2,14 +2,14 @@
 
 File                     |文字列数|翻訳プレビュー | アサイン | 備考 |
 -------------------------|------|------|----------|-------|
-[CvPcb](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Eeschema/po/ja.po)                    |  254 |   [100%](http://kicad.jp/translate/CvPcb-ja.pdf) | starfort |  |
-[Eeschema](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Eeschema/po/ja.po)                 | 1292 |  [99%](http://kicad.jp/translate/Eeschema-ja.pdf) | starfort |  |
-[GerbView](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/GerbView/po/ja.po)                 |  403 | [97%](http://kicad.jp/translate/GerbView-ja.pdf) | @kinichiro |  |
-[Getting_Started_in_KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Getting_Started_in_KiCad/po/ja.po) |  327 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad-ja.pdf) | @kinichiro |  |
-[IDF_Exporter](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/IDF_Exporter/po/ja.po)             |   96 | [100%](http://kicad.jp/translate/IDF_Exporter-ja.pdf) | starfort |  |
-[KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/KiCad/po/ja.po)                    |  175 | [100%](http://kicad.jp/translate/KiCad-ja.pdf) | @nosuz |  |
-[Pcbnew](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Pcbnew/po/ja.po)                   | 1183 |[99%](http://kicad.jp/translate/Pcbnew-ja.pdf) | @miettal, starfort |  |
-[Pl_Editor](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Pl_Editor/po/ja.po)                |  230 | [100%](http://kicad.jp/translate/Pl_Editor-ja.pdf) | starfort |  |
+[CvPcb](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Eeschema/po/ja.po)                    |  254 |   [100%](http://kicad.jp/translate/CvPcb.pdf) | starfort |  |
+[Eeschema](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Eeschema/po/ja.po)                 | 1292 |  [99%](http://kicad.jp/translate/Eeschema.pdf) | starfort |  |
+[GerbView](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/GerbView/po/ja.po)                 |  403 | [97%](http://kicad.jp/translate/GerbView.pdf) | @kinichiro |  |
+[Getting_Started_in_KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Getting_Started_in_KiCad/po/ja.po) |  327 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad.pdf) | @kinichiro |  |
+[IDF_Exporter](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/IDF_Exporter/po/ja.po)             |   96 | [100%](http://kicad.jp/translate/IDF_Exporter.pdf) | starfort |  |
+[KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/KiCad/po/ja.po)                    |  175 | [100%](http://kicad.jp/translate/KiCad.pdf) | @nosuz |  |
+[Pcbnew](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Pcbnew/po/ja.po)                   | 1183 |[99%](http://kicad.jp/translate/Pcbnew.pdf) | @miettal, starfort |  |
+[Pl_Editor](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/Pl_Editor/po/ja.po)                |  230 | [100%](http://kicad.jp/translate/Pl_Editor.pdf) | starfort |  |
 
 # 翻訳作業の概要
 
