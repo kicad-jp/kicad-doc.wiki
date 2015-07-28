@@ -12,8 +12,6 @@ Pcbnew                   |   118 | [100%](http://kicad.jp/translate/Pcbnew-ja.pd
 Pl_Editor                |  27* | [100%](http://kicad.jp/translate/Pl_Editor-ja.pdf) | @kinichiro | |
 
  - 画像数に'*'のある所は独立したenというディレクトリがあり、全てをキャプチャし直さなくてもよいかもしれません。
- - 次の場所のsrc以下の各ツールの下の images/ja_tmp/ というディレクトリに抜き出しました。
-   https://github.com/nosuz/kicad-doc/tree/figure
 
 #画像キャプチャのTips
 
