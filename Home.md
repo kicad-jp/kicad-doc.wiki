@@ -10,7 +10,7 @@ File                     |文字列数|翻訳ステータス | プレビュー |
 [KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/kicad/po/ja.po)                    |  175 | 100% | [pdf](http://kicad.jp/translate/kicad.pdf) [epub](http://kicad.jp/translate/kicad.epub) | @nosuz |  |
 [Pcbnew](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/pcbnew/po/ja.po)                   | 1183 | 100% | [pdf](http://kicad.jp/translate/pcbnew.pdf) [epub](http://kicad.jp/translate/pcbnew.epub) | @miettal, starfort |  |
 [Pl_Editor](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/pl_editor/po/ja.po)                |  230 | 100% | [pdf](http://kicad.jp/translate/pl_editor.pdf) [epub](http://kicad.jp/translate/pl_editor.epub) | starfort |  |
-*プレビューの最終更新：[d86f1ff](https://github.com/kicad-jp/kicad-doc/commit/d86f1ffdbcfe27ea499ab6ebbaecd01455ef3072) 2015年10月27日01時37分（JST）
+*プレビューの最終更新：[7d5b1dc](https://github.com/kicad-jp/kicad-doc/commit/7d5b1dc204e58f10e4293bff715e3c08924fcd8f) 2015年11月25日01時47分（JST）
 
 # 翻訳作業の概要
 
