@@ -6,61 +6,64 @@ KiCad マニュアルの日本語翻訳は以下の流れで行います。
 2. 本家側の翻訳対象ブランチと日本側の同ブランチを同期する （例 4.0ブランチを合わせる）
 3. 日本側で翻訳対象ブランチから翻訳作業ブランチを作成する （例 4.0 から 4.0.3ブランチを作る）
 4. 翻訳作業ブランチ上で全ての ja.po を更新しコミットする （touch src/*.adoc してから make updatepo_ja する）
-5. 翻訳者は 4. の ja.po を Poedit 等を使って翻訳し、翻訳作業ブランチに PR を出す
-6. 翻訳がまとまったら、日本側:翻訳作業ブランチ から 本家側:翻訳対象ブランチ へ PR を出す
+5. https://github.com/kicad-jp/kicad-doc/issues に翻訳作業連絡用の issue を作成して 翻訳作業ブランチを記載し、日本版翻訳作業開始のアナウンスとする
+6. 翻訳者は 5. の翻訳作業連絡用 issue に担当したい文書を宣言し、4. の ja.po を Poedit 等を使って翻訳し、翻訳作業ブランチに PR を出す
+7. 翻訳がまとまったら、日本側:翻訳作業ブランチ から 本家側:翻訳対象ブランチ へ PR を出す
 
-上記の内、翻訳者の作業は 5. のみです。
-2.～4. と 6. は kicad-jp/kicad-doc 管理者が行うものとします。
-
-# 現在の翻訳ステータス
-
-File                     |文字列数|翻訳ステータス | プレビュー | アサイン | 備考 |
--------------------------|------|------|----------|-------|--------|
-[CvPcb](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/cvpcb/po/ja.po)                    |  254 |  100% | [pdf](http://kicad.jp/translate/cvpcb.pdf) [epub](http://kicad.jp/translate/cvpcb.epub) | starfort |  |
-[Eeschema](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/eeschema/po/ja.po)                 | 1292 | 100% | [pdf](http://kicad.jp/translate/eeschema.pdf) [epub](http://kicad.jp/translate/eeschema.epub) | starfort |  |
-[GerbView](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/gerbview/po/ja.po)                 |  403 | 100% | [pdf](http://kicad.jp/translate/gerbview.pdf) [epub](http://kicad.jp/translate/gerbview.epub) | @kinichiro |  |
-[Getting_Started_in_KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/getting_started_in_kicad/po/ja.po) |  327 | 100% | [pdf](http://kicad.jp/translate/getting_started_in_kicad.pdf) [epub](http://kicad.jp/translate/getting_started_in_kicad.epub) | @kinichiro |  |
-[IDF_Exporter](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/idf_exporter/po/ja.po)             |   96 | 100% | [pdf](http://kicad.jp/translate/idf_exporter.pdf) [epub](http://kicad.jp/translate/idf_exporter.epub)  | starfort |  |
-[KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/kicad/po/ja.po)                    |  175 | 100% | [pdf](http://kicad.jp/translate/kicad.pdf) [epub](http://kicad.jp/translate/kicad.epub) | @nosuz |  |
-[Pcbnew](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/pcbnew/po/ja.po)                   | 1183 | 100% | [pdf](http://kicad.jp/translate/pcbnew.pdf) [epub](http://kicad.jp/translate/pcbnew.epub) | @miettal, starfort |  |
-[Pl_Editor](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/pl_editor/po/ja.po)                |  230 | 100% | [pdf](http://kicad.jp/translate/pl_editor.pdf) [epub](http://kicad.jp/translate/pl_editor.epub) | starfort |  |
-*プレビューの最終更新：[7d5b1dc](https://github.com/kicad-jp/kicad-doc/commit/7d5b1dc204e58f10e4293bff715e3c08924fcd8f) 2015年11月25日01時47分（JST）
+上記の内、翻訳者の作業は 6. のみです。
+2.～5. と 7. は kicad-jp/kicad-doc 管理者が行うものとします。
 
 # 翻訳作業の概要
 
- - 翻訳作業と聞いて身構える必要はありません．過去のドキュメントからのコピー＆ペーストが主要な作業になります，
- - 先に自分が担当する場所をメーリングリスト等で宣言してから翻訳を始めると，他の人と作業場所が被ってしまう被害を防げます．
- - 全てが終わってから報告しようとせず，その日その日に，できたところだけ細切れにして翻訳したファイルを送ってください．
+ - 翻訳作業と聞いて身構える必要はありません。過去のドキュメントからのコピー＆ペーストが主要な作業になります。
+ - 先に自分が担当する場所を https://github.com/kicad-jp/kicad-doc/issues の翻訳作業トピックで宣言してから翻訳を始めると、他の人と作業場所が被ってしまう被害を防げます。
+ - 全てが終わってから報告しようとせず、その日その日に、できたところだけ細切れにして翻訳したファイルを送ってください。
 
-# 翻訳作業の心得
+# 翻訳対象となるファイル
+
+ - 翻訳作業ブランチの `src/アプリケーション名/po/ja.po`
+
+# 翻訳作業で使うツール
+
+ - PoEdit https://poedit.net/ がよく使われています。
+ - 設定は `ファイル -> 設定` で以下の箇所を設定しておくと良いと思います。   
+   * [一般]：
+     `名前`と`メール`を設定 (翻訳した ja.po に記録されます)
+   * [上級者モード]：
+     `改行` : "Unix(推奨)"、
+     [レ]`折り返し` : 79、
+     [　]`既存ファイルのフォーマットを保護する`  (ja.po の出力をメンバー間で統一するのに役立ちます)
+
+# 参照すべき過去のドキュメント(日本語版4.0)
+
+ - Cvpcb http://kicad.jp/translate/cvpcb.pdf
+ - Eeschema http://kicad.jp/translate/eeschema.pdf
+ - GerbView http://kicad.jp/translate/gerbview.pdf
+ - ことはじめ http://kicad.jp/translate/getting_started_in_kicad.pdf
+ - IDF_exporter http://kicad.jp/translate/idf_exporter.pdf
+ - Kicad http://kicad.jp/translate/kicad.pdf
+ - Pcbnew http://kicad.jp/translate/pcbnew.pdf
+ - Pl_editor http://kicad.jp/translate/pl_editor.pdf
+
+# KiCadドキュメント公式情報
+
+ - https://github.com/KiCad/kicad-doc
+
+# 翻訳作業 Tips
+
+これまでの翻訳作業で得た Tips を以下にまとめます。
+
+## 翻訳作業の心得
 
  - なるべく，過去の翻訳のコピペで済ます
  - ドキュメント全体で，１つの単語には１つの訳語を当てるようにする
 
-# 翻訳対象となるファイル
-
- - https://github.com/yoneken/kicad-doc/tree/japanese
- - この中の、`src/アプリケーション名/po/ja.po` が翻訳しなければならないファイルになります。
-
-# 翻訳作業で使うツール
-
- - PoEdit http://osdn.jp/projects/sfnet_poedit/
-
-# 参照すべき過去のドキュメント
-
- - http://bazaar.launchpad.net/~kicad-developers/kicad/doc/files/head:/doc/help/ja/
-
-# KiCadドキュメント公式情報
-
- - 旧版: https://code.launchpad.net/~kicad-developers/kicad/doc
- - 新版: https://github.com/KiCad/kicad-doc
-
-# GitHubに関するFAQ
+## GitHubに関するFAQ
 <pre>
 １）単独poファイルのダウンロード方法
 
 例えばEeSchemaの場合は，EeSchemaのja.poがあるディレクトリ
-https://github.com/yoneken/kicad-doc/blob/japanese/src/Eeschema/po/ja.po
+https://github.com/kicad-jp/kicad-doc/blob/ja_4.0.3/src/eeschema/po/ja.po
 に行って，「Raw」と書かれたボタンを押すと，生のファイルが開けます．
 これはテキスト型式ですので，そのままお使いのブラウザの「ページを保存する」機能で保存してください．
 
@@ -75,7 +78,7 @@ https://github.com/yoneken/kicad-doc/blob/japanese/src/Eeschema/po/ja.po
 あとでPDFに出力した段階で微調整をかけます．
 </pre>
 
-# 翻訳メモ
+## 翻訳メモ
 
 ### 入力時の注意事項
  コピペ部分要注意、最後に置換等をすること、KiCad翻訳のローカルルール
@@ -102,3 +105,17 @@ https://github.com/yoneken/kicad-doc/blob/japanese/src/Eeschema/po/ja.po
   alternate symbol(s)（暫定的な訳語：代替シンボル）
   alternate symbolic representation（暫定的な訳語：代替シンボル表現）
   alternate representation（暫定的な訳語：代替(シンボル)表現）
+
+# 現在の翻訳ステータス
+
+File                     |文字列数|翻訳ステータス | プレビュー | アサイン | 備考 |
+-------------------------|------|------|----------|-------|--------|
+[CvPcb](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/cvpcb/po/ja.po)                    |  254 |  100% | [pdf](http://kicad.jp/translate/cvpcb.pdf) [epub](http://kicad.jp/translate/cvpcb.epub) | starfort |  |
+[Eeschema](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/eeschema/po/ja.po)                 | 1292 | 100% | [pdf](http://kicad.jp/translate/eeschema.pdf) [epub](http://kicad.jp/translate/eeschema.epub) | starfort |  |
+[GerbView](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/gerbview/po/ja.po)                 |  403 | 100% | [pdf](http://kicad.jp/translate/gerbview.pdf) [epub](http://kicad.jp/translate/gerbview.epub) | @kinichiro |  |
+[Getting_Started_in_KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/getting_started_in_kicad/po/ja.po) |  327 | 100% | [pdf](http://kicad.jp/translate/getting_started_in_kicad.pdf) [epub](http://kicad.jp/translate/getting_started_in_kicad.epub) | @kinichiro |  |
+[IDF_Exporter](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/idf_exporter/po/ja.po)             |   96 | 100% | [pdf](http://kicad.jp/translate/idf_exporter.pdf) [epub](http://kicad.jp/translate/idf_exporter.epub)  | starfort |  |
+[KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/kicad/po/ja.po)                    |  175 | 100% | [pdf](http://kicad.jp/translate/kicad.pdf) [epub](http://kicad.jp/translate/kicad.epub) | @nosuz |  |
+[Pcbnew](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/pcbnew/po/ja.po)                   | 1183 | 100% | [pdf](http://kicad.jp/translate/pcbnew.pdf) [epub](http://kicad.jp/translate/pcbnew.epub) | @miettal, starfort |  |
+[Pl_Editor](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/pl_editor/po/ja.po)                |  230 | 100% | [pdf](http://kicad.jp/translate/pl_editor.pdf) [epub](http://kicad.jp/translate/pl_editor.epub) | starfort |  |
+*プレビューの最終更新：[7d5b1dc](https://github.com/kicad-jp/kicad-doc/commit/7d5b1dc204e58f10e4293bff715e3c08924fcd8f) 2015年11月25日01時47分（JST）
