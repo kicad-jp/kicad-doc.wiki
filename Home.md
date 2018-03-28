@@ -1,3 +1,12 @@
+# 翻訳作業の概要
+
+ - 翻訳作業と聞いて身構える必要はありません。  
+   過去のドキュメントからのコピー＆ペーストが主要な作業になります。
+ - 先に自分が担当する場所を https://github.com/kicad-jp/kicad-doc/issues の  
+   翻訳作業トピックで宣言してから翻訳を始めると、他の人と作業場所が被ってしまう被害を防げます。
+ - 全てが終わってから報告しようとせず、その日その日に、できたところだけ細切れにして  
+   翻訳したファイルを送ってください。
+
 # KiCad マニュアル 日本語翻訳作業の流れ
 
 ## 安定版
@@ -6,49 +15,44 @@
 1. KiCad 本家側でリリースが近付き翻訳開始のアナウンスメントが出る
 2. 本家側の翻訳対象ブランチと日本側の同ブランチを同期する （例 4.0ブランチを合わせる）
 3. 日本側で翻訳対象ブランチから翻訳作業ブランチを作成する （例 4.0 から 4.0.3ブランチを作る）
-4. 翻訳作業ブランチ上で全ての ja.po を更新しコミットする （touch src/*.adoc してから make updatepo_ja する）
-5. https://github.com/kicad-jp/kicad-doc/issues に翻訳作業連絡用の issue を作成して 翻訳作業ブランチを記載し、日本版翻訳作業開始のアナウンスとする
-6. 翻訳者は 5. の翻訳作業連絡用 issue に担当したい文書を宣言し、4. の ja.po を Poedit 等を使って翻訳し、翻訳作業ブランチに PR を出す
+4. 翻訳作業ブランチ上で全ての ja.po を更新しコミットする  
+   （`cmake -DSINGLE_LANGUAGE=ja ..` してから `make updatepo_ja` する）
+5. https://github.com/kicad-jp/kicad-doc/issues に翻訳作業連絡用の issue を作成して翻訳作業ブランチを記載し、  
+   日本版翻訳作業開始のアナウンスとする
+6. 翻訳者が翻訳する
+   1. 翻訳作業連絡用 issue に担当したい文書を宣言する
+   2. **翻訳作業ブランチ** の `src/アプリケーション名/po/ja.po` を Poedit 等を使って翻訳する
+   3. **翻訳作業ブランチ** の `src/アプリケーション名/po/addendum.ja` に自分のクレジットを追記する
+   4. ja.po と addendum.ja を翻訳作業ブランチに PR を出す
 7. 翻訳がまとまったら、日本側:翻訳作業ブランチ から 本家側:翻訳対象ブランチ へ PR を出す
 
-上記の内、翻訳者の作業は 6. のみです。
+上記の内、翻訳者の作業は 6. のみです。  
+PR の出し方が分からなければメールで送っていただくなどで対応します。  
+自分の作業の対象でない箇所は変更しないようご注意下さい。（例．改行や文字コードを変える、等）  
 2.～5. と 7. は kicad-jp/kicad-doc 管理者が行うものとします。
 
 ## 開発版
-開発版のドキュメントの翻訳は現在行っていません。
+開発版のドキュメントの翻訳は現在行っていません。  
 原文の英語ドキュメントが更新されることで翻訳がすぐ無意味になってしまうためです。
 
-# 翻訳作業の概要
+# 翻訳作業で使うツール PoEdit について
+PoEdit https://poedit.net/ がよく使われています。
 
- - 翻訳作業と聞いて身構える必要はありません。過去のドキュメントからのコピー＆ペーストが主要な作業になります。
- - 先に自分が担当する場所を https://github.com/kicad-jp/kicad-doc/issues の翻訳作業トピックで宣言してから翻訳を始めると、他の人と作業場所が被ってしまう被害を防げます。
- - 全てが終わってから報告しようとせず、その日その日に、できたところだけ細切れにして翻訳したファイルを送ってください。
-
-# 翻訳対象となるファイル
-
- - 翻訳作業ブランチの `src/アプリケーション名/po/ja.po`
-
-# 翻訳作業で使うツール
-
- - PoEdit https://poedit.net/ がよく使われています。
- - 設定は `ファイル -> 設定` で以下の箇所を設定しておくと良いと思います。   
+ - 設定として `ファイル -> 設定` で以下の箇所を設定しておきます。
    * [一般]：
      `名前`と`メール`を設定 (翻訳した ja.po に記録されます)
    * [上級者モード]：
      `改行` : "Unix(推奨)"、
      [レ]`折り返し` : 79、
-     [　]`既存ファイルのフォーマットを保護する`  (ja.po の出力をメンバー間で統一するのに役立ちます)
+     [　]`既存ファイルのフォーマットを保護する`
 
-# 参照すべき過去のドキュメント(日本語版4.0)
+![PoEdit](https://user-images.githubusercontent.com/4927823/38040304-28313db2-32ea-11e8-994b-f47bc1a8e1d0.png)
 
- - Cvpcb http://kicad.jp/translate/cvpcb.pdf
- - Eeschema http://kicad.jp/translate/eeschema.pdf
- - GerbView http://kicad.jp/translate/gerbview.pdf
- - ことはじめ http://kicad.jp/translate/getting_started_in_kicad.pdf
- - IDF_exporter http://kicad.jp/translate/idf_exporter.pdf
- - Kicad http://kicad.jp/translate/kicad.pdf
- - Pcbnew http://kicad.jp/translate/pcbnew.pdf
- - Pl_editor http://kicad.jp/translate/pl_editor.pdf
+ - 一番上の段から翻訳するテキストを1つ選びます。
+ - 選んだ内容が中段の「ソーステキスト：」に表示されます。
+ - 下段の「翻訳：」に訳文を入力してます。
+ - 「翻訳：」の右側のオレンジの「要確認」はこの訳文が翻訳者の確認が必要であることを示しています。
+ - 一番下のステータスバーの所に翻訳の完了状況が表示されます。
 
 # KiCadドキュメント公式情報
 
@@ -110,17 +114,3 @@ https://github.com/kicad-jp/kicad-doc/blob/ja_4.0.3/src/eeschema/po/ja.po
   alternate symbol(s)（暫定的な訳語：代替シンボル）
   alternate symbolic representation（暫定的な訳語：代替シンボル表現）
   alternate representation（暫定的な訳語：代替(シンボル)表現）
-
-# 現在の翻訳ステータス
-
-File                     |文字列数|翻訳ステータス | プレビュー | アサイン | 備考 |
--------------------------|------|------|----------|-------|--------|
-[CvPcb](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/cvpcb/po/ja.po)                    |  254 |  100% | [pdf](http://kicad.jp/translate/cvpcb.pdf) [epub](http://kicad.jp/translate/cvpcb.epub) | starfort |  |
-[Eeschema](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/eeschema/po/ja.po)                 | 1292 | 100% | [pdf](http://kicad.jp/translate/eeschema.pdf) [epub](http://kicad.jp/translate/eeschema.epub) | starfort |  |
-[GerbView](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/gerbview/po/ja.po)                 |  403 | 100% | [pdf](http://kicad.jp/translate/gerbview.pdf) [epub](http://kicad.jp/translate/gerbview.epub) | @kinichiro |  |
-[Getting_Started_in_KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/getting_started_in_kicad/po/ja.po) |  327 | 100% | [pdf](http://kicad.jp/translate/getting_started_in_kicad.pdf) [epub](http://kicad.jp/translate/getting_started_in_kicad.epub) | @kinichiro |  |
-[IDF_Exporter](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/idf_exporter/po/ja.po)             |   96 | 100% | [pdf](http://kicad.jp/translate/idf_exporter.pdf) [epub](http://kicad.jp/translate/idf_exporter.epub)  | starfort |  |
-[KiCad](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/kicad/po/ja.po)                    |  175 | 100% | [pdf](http://kicad.jp/translate/kicad.pdf) [epub](http://kicad.jp/translate/kicad.epub) | @nosuz |  |
-[Pcbnew](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/pcbnew/po/ja.po)                   | 1183 | 100% | [pdf](http://kicad.jp/translate/pcbnew.pdf) [epub](http://kicad.jp/translate/pcbnew.epub) | @miettal, starfort |  |
-[Pl_Editor](https://raw.githubusercontent.com/kicad-jp/kicad-doc/japanese/src/pl_editor/po/ja.po)                |  230 | 100% | [pdf](http://kicad.jp/translate/pl_editor.pdf) [epub](http://kicad.jp/translate/pl_editor.epub) | starfort |  |
-*プレビューの最終更新：[7d5b1dc](https://github.com/kicad-jp/kicad-doc/commit/7d5b1dc204e58f10e4293bff715e3c08924fcd8f) 2015年11月25日01時47分（JST）
