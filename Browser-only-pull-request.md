@@ -2,6 +2,8 @@
 
 git のコマンドやツールを使わずに、Github 上で WEB ブラウザだけでプルリクエストを出す手順をまとめました。
 
+## 自分の作業ブランチの作成
+
 1. 翻訳作業用ブランチを選択する（翻訳作業用ブランチは毎回異なります。この例では 'ja_5.0.0' となってます）
 
 ![](https://user-images.githubusercontent.com/4927823/38198967-d01ca86c-36c9-11e8-8e5f-463f3d50648d.PNG)
@@ -9,6 +11,8 @@ git のコマンドやツールを使わずに、Github 上で WEB ブラウザ�
 2. 翻訳作業用ブランチから自分の作業用ブランチを作る（この例では 'translate_cvpcb_ja' となってます）
 
 ![](https://user-images.githubusercontent.com/4927823/38198968-d0418e34-36c9-11e8-890c-e2ef89134e44.PNG)
+
+## ファイルのダウンロード
 
 3. 自分の作業用ブランチになっていることを確認（この例では 'translate_cvpcb_ja' となってます）
 
@@ -28,6 +32,8 @@ git のコマンドやツールを使わずに、Github 上で WEB ブラウザ�
 
 7. 同様に po フォルダにある addendum.ja をダウンロードする
 
+## 翻訳作業
+
 8. PoEdit で ja.po を翻訳する
 
 ![](https://user-images.githubusercontent.com/4927823/38040304-28313db2-32ea-11e8-994b-f47bc1a8e1d0.png)
@@ -37,6 +43,8 @@ git のコマンドやツールを使わずに、Github 上で WEB ブラウザ�
    の下に自分のクレジットを追加する
 
 ![](https://user-images.githubusercontent.com/4927823/38199101-525dcf18-36ca-11e8-9220-6def5fc47af6.PNG)
+
+## ファイルのアップロードとコミット
 
 10. 4.のフォルダを開き（src -> マニュアル名 -> po）、自分の作業用ブランチになっていることを確認
 
@@ -51,6 +59,8 @@ git のコマンドやツールを使わずに、Github 上で WEB ブラウザ�
 13. ja.po と addendum.ja が画面上に表示されてることを確認し、コミットメッセージを書いて、「Commit changes」をクリックする
 
 ![](https://user-images.githubusercontent.com/4927823/38198978-d18d4b7a-36c9-11e8-9309-bdfee9be8898.PNG)
+
+## プルリクエストを出す
 
 14. トップページに戻るので、そこから自分の作業用ブランチで「Compare & pull request」ボタンをクリックしてプルリクを出す
 
