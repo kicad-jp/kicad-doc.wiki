@@ -86,4 +86,16 @@ git のコマンドやツールを使わずに、Github 上で WEB ブラウザ�
 
 ![](https://user-images.githubusercontent.com/4927823/38198966-cff1a2d4-36c9-11e8-8557-bb98b900a337.PNG)
 
+## マージ
+
+プルリクエスト（PR）が採用されるとマージされ、プルリクエストのページに以下の Merge マークが出て、プルリクエストはクローズされます。
+
+![](https://user-images.githubusercontent.com/4927823/38245902-f42e0154-377a-11e8-837d-6deb92fb49ff.PNG)
+
+## 自分の作業ブランチの削除
+
+マージされた自分の作業ブランチは、プルリクエストのページの下の方にある「Delete branch」ボタンを押して削除してください。
+
+![](https://user-images.githubusercontent.com/4927823/38245903-f4ae2dfc-377a-11e8-81d5-bddf82bd5f71.PNG)
+
 以上です。
