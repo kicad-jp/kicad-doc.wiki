@@ -8,7 +8,9 @@ git のコマンドやツールを使わずに、Github 上で WEB ブラウザ�
 
 ![](https://user-images.githubusercontent.com/4927823/38198967-d01ca86c-36c9-11e8-8e5f-463f3d50648d.PNG)
 
-2. 翻訳作業用ブランチから自分の作業用ブランチを作る（この例では 'translate_cvpcb_ja' となってます）
+2. 翻訳作業用ブランチから自分の作業用ブランチを作る（この例では 'translate_cvpcb_ja' となってます）  
+   他の人と被らないよう、自分の作業用ブランチの名前は  
+   `「自分のアカウント名」+ '_' + 「マニュアル名」+ '_' + 「年月日」` 等にしてください。（例．taro_cvpcb_20180401）
 
 ![](https://user-images.githubusercontent.com/4927823/38198968-d0418e34-36c9-11e8-890c-e2ef89134e44.PNG)
 
