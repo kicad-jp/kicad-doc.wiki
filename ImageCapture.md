@@ -1,19 +1,31 @@
-# 現在の画面キャプチャ作業ステータス
+# 画面キャプチャ作業
 
-File                     |画像数|キャプチャ | アサイン | 備考 |
--------------------------|------|-----------|----------|------|
-CvPcb                    |  18* |  [100%](http://kicad.jp/translate/CvPcb-ja.pdf)     | @kinichiro |  |
-Eeschema                 |   89 |  [100%](http://kicad.jp/translate/Eeschema-ja.pdf)     | @nosuz   |  |
-GerbView                 |   11 |  100%     | @nosuz   |  |
-Getting_Started_in_KiCad |   11 | [100%](http://kicad.jp/translate/Getting_Started_in_KiCad-ja.pdf)  | @kinichiro | |
-IDF_Exporter             |    3 |   [100%](http://kicad.jp/translate/IDF_Exporter-ja.pdf)     | @nosuz   |  |
-KiCad                    |    6 | [100%](http://kicad.jp/translate/KiCad-ja.pdf)  | @nosuz |  |
-Pcbnew                   |   118 | [100%](http://kicad.jp/translate/Pcbnew-ja.pdf)   | starfort, @nosuz |  |
-Pl_Editor                |  27* | [100%](http://kicad.jp/translate/Pl_Editor-ja.pdf) | @kinichiro | |
+日本語マニュアルの画面キャプチャ（スクリーンショット）作業についてまとめました。
 
- - 画像数に'*'のある所は独立したenというディレクトリがあり、全てをキャプチャし直さなくてもよいかもしれません。
+# 画面キャプチャのファイル
+マニュアルの画面のファイルは .png で統一されています。
 
-#画像キャプチャのTips
+ - アイコンのような言語共通の画像ファイルは `src/マニュアル名/images/icons/*.png` です。これらは日本語版用に取り直さなくてよいです。
+ - 言語毎の画像ファイルは `src/マニュアル名/images/ja/*.png` です。これらを日本語版用に取り、ja.po ファイル内での画像ファイルのパスを更新します。
+
+# 画面キャプチャを取る時の丁度良い設定
+以下のようなことが決められると良いのですが、HTMLとPDFとepubの全てで綺麗に表示される設定がいまだに分かりません。。。
+
+ - ディスプレイの解像度： TBD
+ - キャプチャした後の縮小率： TBD
+ - etc.
+
+# 画像ファイルについての注意
+
+ - ファイル名を間違えないようにしましょう。  
+   ja.po で存在しない画像ファイル名を参照していると、マニュアルをビルドする時にエラーでこけます。
+ - ファイルサイズを小さくしましょう。  
+   画像ファイルのサイズが大きいとマニュアル自体のサイズが肥大化するためです。  
+   .png は縮小できるツールが色々あります。例えば、Pngyu とか。デフォルト設定で、見た目変わらず劇的に小さくなります。
+
+# 画像キャプチャのTips
+
+## Ubuntu
 
  - Ubuntuでは、ウィンドウのみをキャプチャするには `Alt+PrtSc` で `gnome-screenshot` を起動するのが便利です。ただしこのショートカットではメニューを開いた状態をキャプチャできません。
 
@@ -22,3 +34,7 @@ Pl_Editor                |  27* | [100%](http://kicad.jp/translate/Pl_Editor-ja.
   # 10秒後にアクティブ・ウインドウだけをキャプチャする。
   gnome-screenshot -w -d 10
 </pre>
+
+## Windows
+
+ - Snipping Tool でメニューを開いた状態をキャプチャするには、「新規作成」ボタンをクリックした後、一度 `ESC` キーを押しておいて、撮りたいメニューを開き、`Ctrl + PrtScr` を押します。
